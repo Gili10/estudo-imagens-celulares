@@ -1,45 +1,38 @@
-# TCC — Classificação de imagens de células sanguíneas
+# TCC — Estudo comparativo de CNNs para classificação de imagens celulares
 
-Projeto de Trabalho de Conclusão de Curso sobre a comparação de redes neurais convolucionais (CNNs) para classificar imagens de células sanguíneas como parasitadas ou não parasitadas.
+Trabalho de Conclusão de Curso sobre classificação de imagens de células sanguíneas, com foco na identificação de células parasitadas e não parasitadas. O projeto explora redes neurais convolucionais (CNNs) e análise de imagens médicas.
 
 ## Objetivo
 
-Investigar modelos de visão computacional para detectar sinais de malária em imagens celulares e comparar seu desempenho com métricas como acurácia, precisão, recall e F1-score.
+Investigar e comparar abordagens de CNN para classificação de imagens celulares. As métricas de avaliação consideradas no material do projeto incluem acurácia, precisão, recall e F1-score.
 
 ## Dados
 
-O README original identifica o conjunto **Cell Images for Detecting Malaria**, do Kaggle, com 27.558 imagens: 13.779 de células parasitadas e 13.779 de células não parasitadas. O conjunto de dados não aparece entre os arquivos da raiz; consulte a fonte original e as condições de uso antes de executar os experimentos.
+O conjunto de dados descrito no trabalho é **Cell Images for Detecting Malaria**, disponibilizado no Kaggle: 27.558 imagens, divididas igualmente entre células parasitadas e não parasitadas. Os arquivos do conjunto não estão incluídos neste repositório; obtenha-os na fonte original e confira os termos de uso antes de executar os experimentos.
 
-## Conteúdo deste repositório
+## Materiais
 
-| Arquivo | Descrição |
-|---|---|
-| `Cópia_de_VGG16_TCC_Final_Giliard_ipynb_.ipynb` | Notebook do experimento. Abra no Jupyter, Google Colab ou VS Code para examinar as células, a preparação dos dados, o treinamento e as avaliações. |
-| `codigo _principal.py` | Script que cria gráficos de acurácia e perda a partir de valores definidos diretamente no próprio arquivo. Ele não treina uma CNN. |
-| `grafico tcc.png` e `grafico tcc parte 1 e 2.png` | Gráficos existentes no repositório. Verifique se correspondem aos resultados finais do notebook antes de usá-los no TCC. |
-| `console-saida.txt` | Registro de erro de inicialização do console do PyCharm. Não é resultado experimental; pode ser removido do material de apresentação ou guardado como diagnóstico de ambiente. |
+- [`Cópia_de_VGG16_TCC_Final_Giliard_ipynb_.ipynb`](./C%C3%B3pia_de_VGG16_TCC_Final_Giliard_ipynb_.ipynb) — notebook principal do projeto.
+- [`codigo _principal.py`](./codigo%20_principal.py) — script de visualização com valores de exemplo definidos diretamente no código; não realiza treinamento de CNN.
+- [`grafico tcc.png`](./grafico%20tcc.png) e [`grafico tcc parte 1 e 2.png`](./grafico%20tcc%20parte%201%20e%202.png) — gráficos mantidos no repositório. Confira sua origem e correspondência com os resultados finais antes de citá-los.
+- [Repositório complementar `estudos-imagens-celulares`](https://github.com/Gili10/estudos-imagens-celulares) — contém código Python e arquivos de dependências relacionados ao tema. Consulte-o como material complementar; os dois repositórios não devem ser tratados como cópias idênticas sem comparar seus conteúdos.
 
 ## Tecnologias
 
-- Python 3
-- TensorFlow / Keras
-- OpenCV
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+Python, Jupyter Notebook, TensorFlow/Keras, OpenCV, NumPy e Matplotlib. Confira as importações e versões nos arquivos do projeto antes de reproduzir o ambiente.
 
-A lista acima reúne as tecnologias descritas na documentação anterior. Confirme as importações e versões utilizadas no notebook antes de reproduzir o ambiente.
+## Como executar o script de gráficos
 
-## Gerar os gráficos do script
-
-O script de gráficos requer Matplotlib. Na raiz do projeto, execute:
+Na raiz do repositório, com Python instalado:
 
 ```bash
 python -m pip install matplotlib
 python "codigo _principal.py"
 ```
 
-Ele salva `graficos_tcc_final.png` na pasta atual. Os valores de acurácia e perda estão fixos no código; portanto, não devem ser apresentados como resultados do treinamento sem validação com os dados e o notebook.
+O script salva `graficos_tcc_final.png` na pasta atual. Os valores usados para os gráficos estão definidos no próprio script e não devem ser interpretados como resultados experimentais confirmados sem validação com o notebook e os dados.
+
+Para abrir o notebook, use Jupyter, Google Colab ou VS Code. A execução dos experimentos requer configurar o conjunto de dados e as dependências correspondentes.
 
 ## Autoria
 
@@ -48,6 +41,4 @@ Ele salva `graficos_tcc_final.png` na pasta atual. Os valores de acurácia e per
 - Giliard Gomes Martins — UNINTER
 - Gian Brustolin — orientação
 
-## Observação de organização
-
-Este repositório reúne somente materiais relacionados a este TCC. A documentação antiga citava pastas e arquivos que não aparecem na raiz atual; por isso, este README descreve os arquivos efetivamente encontrados, sem presumir que essas pastas existam.
+Este é um trabalho desenvolvido em equipe. Esta documentação mantém os créditos dos integrantes e não atribui contribuições individuais específicas.
